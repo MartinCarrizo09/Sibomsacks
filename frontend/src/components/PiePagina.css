@@ -84,16 +84,6 @@ main { flex: 1 0 auto; }
   color: #fff;
 }
 
-/* Bajada del isologotipo, igual que en el header. */
-.footer__claim-marca {
-  margin-top: 4px;
-  font-family: Barlow, "Segoe UI", system-ui, sans-serif;
-  font-size: clamp(7.5px, 0.7vw, 9px);
-  font-weight: 600;
-  letter-spacing: 0.34em;
-  color: rgba(255, 255, 255, 0.62);
-}
-
 .footer__claim {
   margin: 10px 0 0;
   font-size: 14px;

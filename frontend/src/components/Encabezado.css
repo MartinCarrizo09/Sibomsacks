@@ -127,17 +127,6 @@
   white-space: nowrap;
 }
 
-/* Bajada del logo, como en el isologotipo original: el tracking la estira
-   hasta acompanar el ancho del nombre. */
-.navbar__claim {
-  margin-top: 4px;
-  font-family: Barlow, "Segoe UI", system-ui, sans-serif;
-  font-size: clamp(7.5px, .62vw, 9px);
-  font-weight: 600;
-  letter-spacing: .34em;
-  color: rgba(255, 255, 255, .62);
-}
-
 /* ===== CTA ===== */
 .btn-cta {
   display: inline-flex;
